@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>寶蓁早午餐咖啡館 - 精緻豐盛、氣氛溫馨</title>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#885213",
+                    "inverse-primary": "#e7bdb1",
+                    "tertiary-fixed-dim": "#c1cf5f",
+                    "on-tertiary-fixed": "#1a1e00",
+                    "secondary-fixed": "#ffdcbf",
+                    "on-surface": "#1c1c19",
+                    "on-background": "#1c1c19",
+                    "surface-bright": "#fdf9f4",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#2e3300",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f4f0eb",
+                    "background": "#fdf9f4",
+                    "on-primary-fixed": "#2c160e",
+                    "on-secondary-container": "#774403",
+                    "tertiary-fixed": "#ddeb77",
+                    "on-secondary-fixed-variant": "#6a3b00",
+                    "surface": "#fdf9f4",
+                    "outline-variant": "#d4c3be",
+                    "primary-fixed": "#ffdbd0",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#b0bd4f",
+                    "surface-container-highest": "#e6e2dd",
+                    "on-primary-container": "#d4ada1",
+                    "on-error": "#ffffff",
+                    "surface-container": "#f1ede8",
+                    "primary-fixed-dim": "#e7bdb1",
+                    "surface-container-high": "#ebe8e3",
+                    "primary-container": "#5d4037",
+                    "surface-container-low": "#f7f3ee",
+                    "on-tertiary-fixed-variant": "#434b00",
+                    "inverse-surface": "#31302d",
+                    "primary": "#442a22",
+                    "tertiary-container": "#434b00",
+                    "on-secondary-fixed": "#2d1600",
+                    "on-surface-variant": "#504441",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e6e2dd",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#77574d",
+                    "secondary-fixed-dim": "#ffb872",
+                    "secondary-container": "#fdb56e",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#5d4037",
+                    "outline": "#827470",
+                    "surface-dim": "#ddd9d5",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-lg": "64px",
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "margin-sm": "16px",
+                    "margin-md": "32px"
+            },
+            "fontFamily": {
+                    "body-md": ["beVietnamPro"],
+                    "label-sm": ["beVietnamPro"],
+                    "body-lg": ["beVietnamPro"],
+                    "label-lg": ["beVietnamPro"],
+                    "headline-md": ["Epilogue"],
+                    "headline-xl": ["Epilogue"],
+                    "headline-lg": ["Epilogue"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fdf9f4; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .text-shadow-warm {
+            text-shadow: 0 2px 4px rgba(68, 42, 34, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-50/90 backdrop-blur-md border-b border-stone-200 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 lg:px-12 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#5D4037]" data-icon="coffee">coffee</span>
+<span class="text-xl font-bold text-[#5D4037] font-epilogue tracking-tight">寶蓁早午餐咖啡館</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-[#5D4037] font-bold border-b-2 border-[#5D4037] font-epilogue tracking-tight transition-colors" href="#">首頁</a>
+<a class="text-stone-600 font-medium hover:text-[#5D4037] transition-colors font-epilogue tracking-tight" href="#features">特色</a>
+<a class="text-stone-600 font-medium hover:text-[#5D4037] transition-colors font-epilogue tracking-tight" href="#menu">菜單</a>
+<a class="text-stone-600 font-medium hover:text-[#5D4037] transition-colors font-epilogue tracking-tight" href="#location">位置</a>
+</nav>
+<button class="bg-primary-container text-white px-5 py-2 rounded-full text-label-lg active:opacity-80 transition-opacity">
+                立即訂位
+            </button>
+</div>
+</header>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative h-[707px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="寶蓁早午餐咖啡館主視覺" class="w-full h-full object-cover" data-alt="A cozy, sun-drenched brunch cafe interior featuring natural oak wood tables and lush green indoor plants. The lighting is soft and golden, pouring through a large window to create a serene and welcoming morning atmosphere. The color palette is dominated by warm beige and deep brown tones, reflecting a premium yet rustic artisanal aesthetic. A perfectly crafted latte sits on a table in the foreground." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlUpiPb2S2mxYFim_xbak1PjSxuiOWWS65YgUOq2YP26ZTGn3VCi5LI0aVdMmD1ZTAjn7wz_FtZmW-SdWjr1xP_H8bdW6gjJBhkr7PB4_tk1Cot3r2Kv9UnxxvlrP7pv1FFXmFsZXgplxQqRdxk6PCIX0xpm9LDqDpjFnogkzxnCISD0D4Y8vIulrRERYbtOFHmtsmWdmyeQU9Jo9AQpYXPyMVokvHRDwrB51CO-CT5DCJFzbvARpi3BubZqNXcI-xZuG8v6tgUUZZ"/>
+<div class="absolute inset-0 bg-primary/30 backdrop-brightness-75"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<h1 class="font-headline-xl text-white mb-6 text-shadow-warm">寶蓁早午餐咖啡館</h1>
+<p class="font-body-lg text-white/90 mb-8 max-w-2xl mx-auto text-shadow-warm">精緻豐盛、氣氛溫馨，開啟充滿活力的一天</p>
+<a class="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-xl font-label-lg hover:bg-surface-bright transition-colors shadow-lg" href="#menu">
+                    探索美味菜單
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-margin-lg px-6 bg-surface" id="features">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<span class="text-secondary font-label-lg uppercase tracking-widest">Our Strengths</span>
+<h2 class="font-headline-lg text-primary mt-2">堅持品質的每一份美味</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-full mb-6">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-headline-md text-primary mb-4">份量十足</h3>
+<p class="font-body-md text-on-surface-variant">我們的套餐堅持新鮮現做，每一盤都份量十足、料多實在，讓您享受到最誠實的美味飽足感。</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-full mb-6">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="mood">mood</span>
+</div>
+<h3 class="font-headline-md text-primary mb-4">優美氣氛</h3>
+<p class="font-body-md text-on-surface-variant">精緻的燈光與溫暖的木質裝潢，打造出如家一般的溫馨氛圍，是您放鬆身心、享受慢活時光的最佳選擇。</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-full mb-6">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="favorite">favorite</span>
+</div>
+<h3 class="font-headline-md text-primary mb-4">親切待客</h3>
+<p class="font-body-md text-on-surface-variant">老闆娘熱情招呼與體貼入微的服務，充滿濃濃的人情味，讓每一位顧客都能感受到最真摯的款待。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section (Asymmetric Bento Grid) -->
+<section class="py-margin-lg px-6 bg-surface-container-low" id="menu">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="text-secondary font-label-lg uppercase tracking-widest">Menu Collection</span>
+<h2 class="font-headline-lg text-primary mt-2">精緻選餐</h2>
+</div>
+<div class="flex gap-4">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1 rounded-full text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="leaf">eco</span>
+                            在地食材
+                        </span>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-4 py-1 rounded-full text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                            每日限量
+                        </span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Brunch Item -->
+<div class="md:col-span-7 group relative overflow-hidden rounded-xl h-[400px]">
+<img alt="精緻早午餐套餐" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A beautifully plated brunch set on a white ceramic dish, featuring a golden-brown croissant, soft scrambled eggs, fresh organic mixed greens, and perfectly ripened avocado slices. The scene is bright and airy with soft morning sunlight, set against a rustic wooden tabletop background in a warm beige color palette, embodying a wholesome and artisanal culinary experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUFAGWn7XhLPnvZb0uB-m6J2WP_h8IA6S3pIvUi8dxGwjXgt8wOTC6otQK2p954M8shnydAxtHcako1CKVsdARglZgws-bFe3JxKwmhavppoJ7y_K_CIxRESmLmv_WjZE4IDHeEZO6VzXVKKB7HHGGam6hYTOpWrkA4EOZ0BpGlbI_-3tK0sj1GDaOSuSqbw7Br4qC1io_WeACn_vY2Z45XmoVJB8eLV6B5iQ5yJN-vYncc4lokW9AntycT9X_GooFdpfRExuzJ5N_"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+<h3 class="font-headline-md mb-2">精緻早午餐套餐</h3>
+<p class="font-body-md opacity-90 max-w-md">嚴選在地小農食材，搭配現烤酥脆可頌與滑順歐姆蛋，營養均衡且層次豐富。</p>
+</div>
+<div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 rounded-lg text-label-sm font-bold">推薦</div>
+</div>
+<!-- Coffee Item -->
+<div class="md:col-span-5 group relative overflow-hidden rounded-xl h-[400px]">
+<img alt="手作咖啡系列" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A close-up of a perfectly poured cafe latte with intricate leaf latte art on the creamy foam surface. The cup is a matte ceramic in a soft earthy tone, sitting on a natural wood coaster. The background shows a soft-focus cafe interior with warm golden lighting and hints of green plants, emphasizing a relaxed and sophisticated coffee culture experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtD2oTlV4rCc4vUMRrAxhOHuTtA-teP2JqD5g7MYF5zKVYKTGDvKlQ5ShUE8M-Pt-qxWNTKzbzWbwDS57UfKfvDJdq0AfpUyKXxiDIv0gOWmtmTso25exatCKyMf8H7QTrxndfkhy99A0Tlk64z9u4VJgg_NcIb3Pj_HICDwChwKhnQMuWnnLrc9NSAY_U-gNYsVECu3jGGPVbhTIsbAKk4NfBFrDvPu3Z7zAxqI_Zzv-HG5meZ6UwUpOyYRIAx7Se32qxUGzFqjsO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+<h3 class="font-headline-md mb-2">手作咖啡系列</h3>
+<p class="font-body-md opacity-90">職人精選咖啡豆，現磨現沖的醇厚香氣，為您的早晨帶來最優雅的甦醒。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-margin-lg px-6 bg-surface" id="location">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-12">
+<span class="text-secondary font-label-lg uppercase tracking-widest">Find Us</span>
+<h2 class="font-headline-lg text-primary mt-2">店家位置地圖</h2>
+</div>
+<div class="relative w-full rounded-2xl overflow-hidden border-8 border-surface-container-high shadow-xl aspect-[16/9] md:aspect-[21/9]">
+    <iframe src="https://maps.google.com/maps?q=臺中市霧峰區吉峰路155-10號&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+        class="absolute inset-0 w-full h-full border-0" 
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+<div class="mt-8 text-center">
+    <a href="https://maps.app.goo.gl/Ft794o52ad8yB8LD8?g_st=ic" target="_blank" class="inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-label-lg hover:bg-primary-container transition-colors shadow-lg">
+        <span class="material-symbols-outlined">map</span>
+        在 Google 地圖中開啟
+    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#5D4037] text-stone-100 py-12 border-t border-white/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-8 lg:px-16 w-full max-w-7xl mx-auto gap-8 font-epilogue leading-relaxed">
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-white" data-icon="coffee">coffee</span>
+<h2 class="text-lg font-bold text-white">寶蓁早午餐咖啡館 Bao Zhen Brunch Cafe</h2>
+</div>
+<p class="text-stone-300/80 max-w-xs mb-6">用心製作每一份餐點，只為看見您滿意的笑容。歡迎來到霧峰最溫暖的角落。</p>
+</div>
+<div class="flex-1 space-y-4">
+<h3 class="text-white font-bold mb-4">聯絡資訊</h3>
+<div class="flex items-center gap-3 text-stone-300/80 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="pin_drop">pin_drop</span>
+<span>臺中市霧峰區吉峰路155-10號</span>
+</div>
+<div class="flex items-center gap-3 text-stone-300/80 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span>04 2330 9989</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="text-white font-bold mb-4">營業時間</h3>
+<ul class="space-y-2 text-stone-300/80">
+<li class="flex justify-between">
+<span>星期一</span>
+<span class="text-error-container/80">休息中</span>
+</li>
+<li class="flex justify-between">
+<span>星期二至星期日</span>
+<span>9:00 AM - 5:00 PM</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 lg:px-16 mt-12 pt-8 border-t border-white/10 text-center">
+<p class="text-stone-300/60 text-label-sm">© 2024 寶蓁早午餐咖啡館 Bao Zhen Brunch Cafe. All Rights Reserved.</p>
+</div>
+</footer>
+</body></html>
